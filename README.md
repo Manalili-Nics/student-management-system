@@ -1,4 +1,4 @@
-@"
+
 # 📚 Student Management System
 
 A fully functional web-based Student Management System built with HTML, CSS, and JavaScript. This application allows educational institutions to manage student records efficiently with complete CRUD (Create, Read, Update, Delete) operations.
